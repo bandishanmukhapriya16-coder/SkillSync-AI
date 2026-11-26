@@ -1,0 +1,49 @@
+career,profile_id,skills
+Python Developer,1,Python OOP data structures SQL Git Flask Django
+Python Developer,2,Python functions classes APIs SQL Git backend development
+Python Developer,3,Python programming Flask Django database testing Git
+Python Developer,4,Python algorithms OOP REST API SQL software development
+Java Developer,1,Java OOP data structures SQL Git Spring Boot
+Java Developer,2,Java programming collections classes Spring database
+Java Developer,3,Java algorithms multithreading SQL Maven Git
+Java Developer,4,Java Spring Boot REST APIs OOP software development
+Frontend Developer,1,HTML CSS JavaScript React responsive design Git
+Frontend Developer,2,HTML CSS JavaScript DOM React user interface
+Frontend Developer,3,React JavaScript CSS frontend web accessibility
+Frontend Developer,4,HTML CSS responsive layouts JavaScript browser development
+Backend Developer,1,Python Java SQL APIs database Git server development
+Backend Developer,2,REST APIs backend database SQL authentication Python
+Backend Developer,3,Java Spring Boot SQL server side APIs Git
+Backend Developer,4,Python Flask database API development SQL
+Full Stack Developer,1,HTML CSS JavaScript React Node.js SQL Git
+Full Stack Developer,2,React JavaScript Node Express database frontend backend
+Full Stack Developer,3,HTML CSS React APIs Node.js database
+Full Stack Developer,4,JavaScript frontend backend SQL Git full stack
+Data Analyst,1,Python SQL Excel Power BI statistics data visualization
+Data Analyst,2,Excel SQL dashboard reporting Power BI analytics
+Data Analyst,3,Python pandas statistics charts data cleaning SQL
+Data Analyst,4,Power BI Excel data visualization business analytics
+Data Scientist,1,Python SQL statistics machine learning pandas NumPy visualization
+Data Scientist,2,Python data science statistics regression classification pandas
+Data Scientist,3,Machine learning Python SQL data analysis statistics
+Data Scientist,4,Python NumPy pandas statistical modeling data visualization
+Machine Learning Engineer,1,Python machine learning scikit-learn statistics deep learning TensorFlow Git
+Machine Learning Engineer,2,Python model training deployment machine learning pandas scikit-learn
+Machine Learning Engineer,3,TensorFlow Python neural networks machine learning model evaluation
+Machine Learning Engineer,4,Python ML algorithms feature engineering scikit-learn deployment
+AI Engineer,1,Python machine learning deep learning NLP TensorFlow generative AI
+AI Engineer,2,Python large language models NLP neural networks AI applications
+AI Engineer,3,Generative AI prompt engineering Python deep learning NLP
+AI Engineer,4,Python AI models computer vision machine learning TensorFlow
+Cybersecurity Analyst,1,Networking Linux cybersecurity Python ethical hacking cryptography
+Cybersecurity Analyst,2,Network security threat analysis Linux security monitoring
+Cybersecurity Analyst,3,Cybersecurity vulnerability assessment networking cryptography
+Cybersecurity Analyst,4,Linux networking incident response security fundamentals
+Cloud Engineer,1,Cloud computing AWS Linux networking Docker Python
+Cloud Engineer,2,AWS cloud infrastructure deployment Linux networking
+Cloud Engineer,3,Cloud services virtual machines storage networking AWS
+Cloud Engineer,4,Python AWS cloud automation Linux infrastructure
+DevOps Engineer,1,Linux Git Docker Kubernetes CI/CD AWS Python
+DevOps Engineer,2,GitHub Actions Docker deployment automation Kubernetes
+DevOps Engineer,3,Linux scripting CI/CD containers cloud infrastructure
+DevOps Engineer,4,Docker Kubernetes monitoring AWS DevOps pipelines
