@@ -1,139 +1,153 @@
-# SkillSync AI – Intelligent Skill Gap Detection and Personalized Career Roadmap Recommendation System
+# SkillSync AI – AI-Powered Career Recommendation System
 
-## 1. Project Overview
+## Overview
 
-SkillSync AI is an AI-powered career guidance application designed to help students identify their skills, understand skill gaps, and explore suitable career opportunities.
+SkillSync AI is an AI-powered career recommendation application designed to help users explore suitable career opportunities based on career-related training data. It uses Machine Learning and Natural Language Processing techniques to process information and generate career recommendations.
 
-The system uses Machine Learning to predict a suitable career domain based on the skills entered by the user. It compares the user's existing skills with the skills required for the selected career and provides a personalized learning roadmap and course recommendations.
+The project uses a K-Nearest Neighbors (KNN) model and TF-IDF vectorization to support its recommendation functionality.
 
-The application is developed using Python and Streamlit, providing an interactive and user-friendly dashboard.
+## Problem Statement
 
-## 2. Objectives
+Students and job seekers often find it difficult to identify career paths that align with their skills and interests. SkillSync AI aims to simplify career exploration through a machine-learning-based recommendation system.
 
-- Identify suitable career domains based on user skills.
-- Predict career paths using Machine Learning.
-- Analyze existing skills and identify missing skills.
-- Calculate skill match percentage.
-- Generate personalized learning roadmaps.
-- Recommend relevant courses and learning resources.
-- Help students make informed career decisions.
+## Objectives
 
-## 3. Technologies Used
+- Develop an AI-based career recommendation application.
+- Apply machine learning techniques to career-related data.
+- Use NLP-based text vectorization.
+- Provide an interactive user interface.
+- Help users explore relevant career options.
+
+## Features
+
+- Interactive Streamlit application.
+- Machine Learning-based recommendation system.
+- K-Nearest Neighbors (KNN) model.
+- TF-IDF text vectorization.
+- Career training dataset integration.
+- Pre-trained model loading.
+
+## Technologies Used
 
 | Technology | Purpose |
 |---|---|
 | Python | Core programming language |
-| Streamlit | Web application and dashboard |
-| Pandas | Data handling and processing |
+| Streamlit | User interface |
 | Scikit-learn | Machine Learning |
-| TF-IDF Vectorizer | Text feature extraction |
-| K-Nearest Neighbors (KNN) | Career prediction |
-| Plotly | Data visualization |
+| TF-IDF | Text feature extraction |
+| KNN | Recommendation model |
+| Pandas | Data processing |
+| Pickle | Saving trained model files |
 
-## 4. Key Features
-
-### Career Prediction
-Predicts a suitable career domain based on the skills entered by the user.
-
-### Skill Gap Analysis
-Compares existing user skills with the skills required for a career and identifies missing skills.
-
-### Skill Match Percentage
-Displays the percentage of matching skills to help users understand their current skill alignment.
-
-### Personalized Learning Roadmap
-Provides a structured learning path to help users develop the missing skills.
-
-### Course Recommendations
-Suggests relevant courses and learning resources for improving skills.
-
-### Interactive Dashboard
-Provides visual representations of skill analysis and career recommendations.
-
-### Prediction History
-Maintains prediction results during the application session and allows users to download the history as a CSV file.
-
-## 5. Machine Learning Approach
-
-The project uses the following Machine Learning techniques:
-
-1. **TF-IDF Vectorization:** Converts textual skill information into numerical features.
-2. **K-Nearest Neighbors (KNN):** Predicts a suitable career domain by comparing the user's skill profile with available career profiles.
-3. **Skill Gap Analysis:** Identifies the difference between the user's current skills and the skills required for the predicted career.
-
-## 6. Project Structure
+## Project Structure
 
 ```text
-SkillSync_AI/
+SkillSync_AI_Complete/
+│
+├── data/
+│   └── career_training_data.csv
+│
+├── model/
+│   ├── knn_model.pkl
+│   ├── tfidf_vectorizer.pkl
+│   └── training_data.csv
 │
 ├── streamlit_app.py
+├── train_model.py
+├── requirements.txt
 ├── README.md
+└── .gitignore
 ```
 
-## 7. Installation and Execution
+## System Architecture
 
-### Step 1: Clone the Repository
+1. **Dataset:** Career-related training data is stored in CSV format.
+2. **Preprocessing:** Text data is processed for machine learning.
+3. **Feature Extraction:** TF-IDF converts text into numerical features.
+4. **Model Training:** KNN is trained using the prepared data.
+5. **Model Storage:** The trained model and vectorizer are saved as pickle files.
+6. **Application:** Streamlit provides the interactive application interface.
+
+## Installation and Setup
+
+### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/bandishanmukhapriya16-coder/SkillSync-AI
 ```
 
-### Step 2: Open the Project Folder
+### 2. Navigate to the Project Folder
 
 ```bash
-cd SkillSync_AI
+cd SkillSync_AI_Complete
 ```
 
-### Step 3: Install Required Libraries
+### 3. Create a Virtual Environment
 
 ```bash
-pip install streamlit pandas plotly scikit-learn
+python -m venv .venv
 ```
 
-### Step 4: Run the Application
+### 4. Activate the Environment
+
+**Windows:**
+
+```powershell
+.venv\Scripts\activate
+```
+
+### 5. Install Dependencies
 
 ```bash
-python -m streamlit run streamlit_app.py
+pip install -r requirements.txt
 ```
 
-### Step 5: Open in Browser
+### 6. Train the Model (Optional)
 
-The application will run locally at:
-
-```text
-http://localhost:8501
+```bash
+python train_model.py
 ```
 
-## 8. How to Use
+### 7. Run the Application
 
-1. Open the SkillSync AI application.
-2. Enter your skills in the input section.
-3. Select or explore the predicted career domain.
-4. View your skill match percentage.
-5. Identify missing skills through skill gap analysis.
-6. Explore the personalized learning roadmap.
-7. Review recommended courses and resources.
-8. Download your prediction history if required.
+```bash
+streamlit run streamlit_app.py
+```
 
-## 9. Future Enhancements
+The application will open in your browser.
 
-- Integration with real-world job market datasets.
-- Advanced career recommendation models.
-- Resume analysis and skill extraction.
-- Integration with online learning platforms.
-- Personalized recommendations based on career interests.
-- Job-role matching and placement assistance.
+## Machine Learning Details
 
-## 10. Conclusion
+**Algorithm:** K-Nearest Neighbors (KNN)
 
-SkillSync AI aims to bridge the gap between students' existing skills and industry requirements. By combining Machine Learning, skill gap analysis, and personalized learning recommendations, the application helps students explore career opportunities and plan their professional development.
+**Feature Extraction:** TF-IDF Vectorization
 
----
+**Model Files:**
+- `knn_model.pkl` – Saved KNN model.
+- `tfidf_vectorizer.pkl` – Saved TF-IDF vectorizer.
+- `training_data.csv` – Training data used by the project.
 
-**Project Name:** SkillSync AI
+## Future Enhancements
 
-**Project Title:** Intelligent Skill Gap Detection and Personalized Career Roadmap Recommendation System
+- Add user authentication.
+- Integrate a larger career dataset.
+- Improve recommendation accuracy.
+- Add personalized career roadmaps.
+- Include skill-gap analysis.
+- Deploy the application online.
 
-**Domain:** Artificial Intelligence and Machine Learning
+## Conclusion
 
-**Developed Using:** Python and Streamlit
+SkillSync AI demonstrates how Machine Learning and Natural Language Processing can be applied to career exploration. By combining TF-IDF vectorization, KNN, and Streamlit, the project provides an interactive foundation for AI-powered career recommendations.
+
+## Author
+
+**Shanmukha Priya Bandi**
+
+B.Tech – Computer Science and Engineering
+
+Sai University, Chennai
+
+## License
+
+This project is developed for educational and academic purposes.
